@@ -33,3 +33,8 @@ git clone --recurse-submodules https://github.com/Izanobixx/Agentic-SDD.git
 | Producto | Sin IA (backend determinista) | Con LLM: tests para lo determinista y evals (con inyección de prompt y privacidad) para el modelo |
 | Revisión de seguridad | Validación, SQL, roles | Permisos de conectores, secretos, datos personales, inyección de prompt |
 | Equipo | 5 personas | 2 personas |
+
+## Autoría
+
+- **Izan Pinto Fortea** ([@Izanobixx](https://github.com/Izanobixx)): arquitecto y specs en BiciCampus; diseño y adaptación del sistema para el asistente.
+- **Sergio Graciá del Cisne**: coautor del sistema de agentes de BiciCampus, responsable de la construcción (agentes autor-tests y programador, comando `/construir`, skill de tests de aceptación), la parte que más se ha reutilizado en el asistente.
