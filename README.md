@@ -7,7 +7,7 @@ Proyectos construidos con **spec-driven development agéntico**: un sistema mult
 | Proyecto | Qué es | Sistema de agentes |
 |---|---|---|
 | [BiciCampusHackathon](https://github.com/Izanobixx/BiciCampusHackathon) | App de préstamo de bicis y patinetes del campus. NTT DATA x UPV Agentic Engineering Hackathon (diciembre 2026), equipo de 5. | Completo: 8 agentes, requisitos con doble análisis independiente y reconciliación, planificación, construcción, cambios de requisitos y telemetría. |
-| [asistente-productividad](https://github.com/Izanobixx/asistente-productividad) | Asistente de IA (local o nube) para estudiantes: correo, entregas de la universidad, planificación y automatizaciones. | Versión ligera derivada de la anterior: 4 agentes y 3 comandos, más **evals** para el comportamiento del LLM. |
+| [ZexAsistenteLocal](https://github.com/Izanobixx/ZexAsistenteLocal) | **Zex**: asistente de IA (local o nube) para estudiantes: correo, entregas de la universidad, planificación y automatizaciones. | Versión ligera derivada de la anterior: 4 agentes y 3 comandos, más **evals** para el comportamiento del LLM. |
 
 Los dos están enlazados como submódulos en [proyectos/](proyectos/):
 
@@ -26,7 +26,7 @@ git clone --recurse-submodules https://github.com/Izanobixx/Agentic-SDD.git
 
 ## Qué cambia entre uno y otro
 
-| | BiciCampus | Asistente |
+| | BiciCampus | Zex |
 |---|---|---|
 | Entrada | Épicas de una wiki | Peticiones escritas por el equipo |
 | Requisitos | 2 analistas + reconciliador + historiador | El arquitecto lee la petición directamente |
@@ -36,5 +36,5 @@ git clone --recurse-submodules https://github.com/Izanobixx/Agentic-SDD.git
 
 ## Autoría
 
-- **Izan Pinto Fortea** ([@Izanobixx](https://github.com/Izanobixx)): arquitecto y specs en BiciCampus; diseño y adaptación del sistema para el asistente.
-- **Sergio Graciá del Cisne**: coautor del sistema de agentes de BiciCampus, responsable de la construcción (agentes autor-tests y programador, comando `/construir`, skill de tests de aceptación), la parte que más se ha reutilizado en el asistente.
+- **Izan Pinto Fortea** ([@Izanobixx](https://github.com/Izanobixx)): arquitecto y specs en BiciCampus; diseño y adaptación del sistema para Zex.
+- **Sergio Graciá del Cisne**: coautor del sistema de agentes de BiciCampus, responsable de la construcción (agentes autor-tests y programador, comando `/construir`, skill de tests de aceptación), la parte que más se ha reutilizado en Zex.
