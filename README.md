@@ -28,11 +28,11 @@ git clone --recurse-submodules https://github.com/Izanobixx/Agentic-SDD.git
 
 | | BiciCampus | Zex |
 |---|---|---|
-| Entrada | Épicas de una wiki | Peticiones escritas por el equipo |
+| Entrada | Épicas de una wiki | Peticiones escritas por el autor |
 | Requisitos | 2 analistas + reconciliador + historiador | El arquitecto lee la petición directamente |
 | Producto | Sin IA (backend determinista) | Con LLM: tests para lo determinista y evals (con inyección de prompt y privacidad) para el modelo |
 | Revisión de seguridad | Validación, SQL, roles | Permisos de conectores, secretos, datos personales, inyección de prompt |
-| Equipo | 5 personas | 2 personas |
+| Equipo | 5 personas | 1 persona |
 
 ## Autoría
 
