@@ -7,9 +7,8 @@ Proyectos construidos con spec-driven development agéntico: un sistema multiage
 | Proyecto | Qué es | Sistema de agentes |
 |---|---|---|
 | [BiciCampusHackathon](https://github.com/Izanobixx/BiciCampusHackathon) | App de préstamo de bicis y patinetes del campus. NTT DATA x UPV Agentic Engineering Hackathon (diciembre 2026), equipo de 5. | Completo: 8 agentes, requisitos con doble análisis independiente y reconciliación, planificación, construcción, cambios de requisitos y telemetría. |
-| [ZexAsistenteLocal](https://github.com/Izanobixx/ZexAsistenteLocal) | Zex: asistente de IA (local o nube) para estudiantes: correo, entregas de la universidad, planificación y automatizaciones. | Versión ligera derivada de la anterior: 4 agentes y 3 comandos, más evals para el comportamiento del LLM. |
 
-Los dos están enlazados como submódulos en [proyectos/](proyectos/):
+El proyecto está enlazado como submódulo en [proyectos/](proyectos/):
 
 ```bash
 git clone --recurse-submodules https://github.com/Izanobixx/Agentic-SDD.git
@@ -24,17 +23,7 @@ git clone --recurse-submodules https://github.com/Izanobixx/Agentic-SDD.git
 - Rutas, no contenido. Los agentes no se hablan: se pasan rutas de ficheros. Menos tokens y trazabilidad completa.
 - Lo verificable lo hace código. Scripts Node sin dependencias (0 tokens); el modelo solo trabaja donde hace falta criterio.
 
-## Qué cambia entre uno y otro
-
-| | BiciCampus | Zex |
-|---|---|---|
-| Entrada | Épicas de una wiki | Peticiones escritas por el autor |
-| Requisitos | 2 analistas + reconciliador + historiador | El arquitecto lee la petición directamente |
-| Producto | Sin IA (backend determinista) | Con LLM: tests para lo determinista y evals (con inyección de prompt y privacidad) para el modelo |
-| Revisión de seguridad | Validación, SQL, roles | Permisos de conectores, secretos, datos personales, inyección de prompt |
-| Equipo | 5 personas | 1 persona |
-
 ## Autoría
 
-- Izan Pinto Fortea ([@Izanobixx](https://github.com/Izanobixx)): arquitecto y specs en BiciCampus; diseño y adaptación del sistema para Zex.
-- Sergio Graciá del Cisne: coautor del sistema de agentes de BiciCampus, responsable de la construcción (agentes autor-tests y programador, comando `/construir`, skill de tests de aceptación), la parte que más se ha reutilizado en Zex.
+- Izan Pinto Fortea ([@Izanobixx](https://github.com/Izanobixx)): arquitecto y specs en BiciCampus.
+- Sergio Graciá del Cisne: coautor del sistema de agentes de BiciCampus, responsable de la construcción (agentes autor-tests y programador, comando `/construir`, skill de tests de aceptación), la parte central del sistema.

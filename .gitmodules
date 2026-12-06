@@ -1,6 +1,3 @@
 [submodule "proyectos/BiciCampusHackathon"]
 	path = proyectos/BiciCampusHackathon
 	url = https://github.com/Izanobixx/BiciCampusHackathon.git
-[submodule "proyectos/ZexAsistenteLocal"]
-	path = proyectos/ZexAsistenteLocal
-	url = https://github.com/Izanobixx/ZexAsistenteLocal.git
